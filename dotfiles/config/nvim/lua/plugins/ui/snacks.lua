@@ -7,8 +7,8 @@ return {
       },
 
       statuscolumn = {
-        enabled = false
-      }
+        enabled = false,
+      },
 
       -- styles = {
       --   terminal = {
