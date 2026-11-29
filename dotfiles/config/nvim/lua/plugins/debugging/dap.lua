@@ -10,35 +10,35 @@ return {
 
     keys = {
       {
-        "<F5>",
+        "<leader>dc",
         function()
           require("dap").continue()
         end,
         desc = "Debug Continue",
       },
       {
-        "<F10>",
+        "<leader>do",
         function()
           require("dap").step_over()
         end,
         desc = "Step Over",
       },
       {
-        "<F11>",
+        "<leader>di",
         function()
           require("dap").step_into()
         end,
         desc = "Step Into",
       },
       {
-        "<F12>",
+        "<leader>df",
         function()
           require("dap").step_out()
         end,
         desc = "Step Out",
       },
       {
-        "<leader>db",
+        "<leader>dt",
         function()
           require("dap").toggle_breakpoint()
         end,
@@ -72,6 +72,26 @@ return {
       local dapui = require("dapui")
 
       dapui.setup()
+
+      dap.adapters.lldb = {
+        type = "executable",
+        command = "/Applications/Xcode.app/Contents/Developer/usr/bin/lldb-dap",
+        name = "lldb",
+      }
+
+      dap.configurations.cpp = {
+        {
+          name = "Launch C++ executable",
+          type = "lldb",
+          request = "launch",
+          program = function()
+            return vim.fn.input("Path to executable: ", vim.fn.getcwd() .. "/", "file")
+          end,
+          cwd = "${workspaceFolder}",
+          stopOnEntry = false,
+          args = {},
+        },
+      }
 
       require("nvim-dap-virtual-text").setup()
 
