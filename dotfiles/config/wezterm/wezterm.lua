@@ -28,7 +28,7 @@ config.animation_fps = 120
 config.front_end = "WebGpu"
 
 config.font = wezterm.font("JetBrainsMono Nerd Font")
-config.font_size = 24
+config.font_size = 26
 
 config.line_height = 1.15
 
@@ -38,7 +38,7 @@ config.use_fancy_tab_bar = false
 
 config.hide_tab_bar_if_only_one_tab = true
 
-config.window_decorations = "NONE"
+config.window_decorations = "RESIZE"
 
 config.window_close_confirmation = "NeverPrompt"
 
