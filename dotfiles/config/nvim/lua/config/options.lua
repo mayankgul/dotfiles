@@ -21,3 +21,6 @@ vim.opt.sessionoptions = {
   "winsize",
   "terminal",
 }
+
+vim.opt.statuscolumn = ""
+vim.opt.foldcolumn = "0"

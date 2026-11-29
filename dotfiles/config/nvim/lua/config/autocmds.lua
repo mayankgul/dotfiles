@@ -31,3 +31,11 @@ vim.api.nvim_create_autocmd("ColorScheme", {
     end
   end,
 })
+
+vim.api.nvim_create_autocmd({ "BufWinEnter", "OptionSet" }, {
+  callback = function()
+    if vim.wo.foldcolumn ~= "0" then
+      vim.wo.foldcolumn = "0"
+    end
+  end,
+})

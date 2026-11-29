@@ -6,6 +6,10 @@ return {
         enabled = false,
       },
 
+      statuscolumn = {
+        enabled = false
+      }
+
       -- styles = {
       --   terminal = {
       --     position = "float",
