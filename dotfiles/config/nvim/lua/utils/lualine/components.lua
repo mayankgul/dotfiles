@@ -1,5 +1,9 @@
 return {
   pretty_filename = function()
+    if vim.g.is_cppman_active == 1 then
+      return "󰘦 " .. (vim.g.page_name or "C++ Reference")
+    end
+
     local filename = vim.fn.expand("%:t")
 
     if filename == "" then

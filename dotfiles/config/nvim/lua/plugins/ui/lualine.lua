@@ -232,6 +232,12 @@ return {
               },
               colored = true,
               icon_only = false,
+
+              fmt = function(str)
+                if vim.g.is_cppman_active == 1 then
+                  return "cppman"
+                end
+              end,
             },
 
             {
