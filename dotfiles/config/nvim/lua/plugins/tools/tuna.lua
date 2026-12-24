@@ -19,6 +19,13 @@ return {
         },
       },
 
+      submit = {
+        command = 'submitter "$(URL)" "$(LANG)" "$(FABSPATH)"',
+        languages = {
+          cpp = "GNU G++20 13.2 (64 bit, winlibs)",
+        },
+      },
+
       -- Maximum execution time in milliseconds
       maximum_time = 3000,
 
@@ -46,9 +53,6 @@ return {
 
       -- Complete contest downloads
       downloaded_contests_directory = "$(HOME)/Documents/Code/dsa/codeforces/contests/$(JUDGE)/$(CONTEST)",
-
-      -- Testcases
-      testcases_directory = "testcases",
 
       -- Store testcases inside each problem directory
       testcases_directory = "testcases",
