@@ -22,7 +22,7 @@ return {
       submit = {
         command = 'submitter "$(URL)" "$(LANG)" "$(FABSPATH)"',
         languages = {
-          cpp = "GNU G++20 13.2 (64 bit, winlibs)",
+          cpp = "C++",
         },
       },
 
