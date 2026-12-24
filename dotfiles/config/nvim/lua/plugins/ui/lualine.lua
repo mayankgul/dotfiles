@@ -107,6 +107,10 @@ return {
           globalstatus = true,
           icons_enabled = true,
 
+          ignore_focus = {
+            "tuna",
+          },
+
           section_separators = {
             left = "",
             right = "",
@@ -153,6 +157,21 @@ return {
                 left = 2,
                 right = 0.5,
               },
+              color = {
+                fg = colors.blue,
+                gui = "bold",
+              },
+            },
+
+            -- Tuna problem
+            {
+              require("utils.lualine.components").tuna_problem,
+
+              padding = {
+                left = 2,
+                right = 0.5,
+              },
+
               color = {
                 fg = colors.blue,
                 gui = "bold",
@@ -238,6 +257,16 @@ return {
                   return "cppman"
                 end
               end,
+            },
+
+            -- Tuna submission verdict
+            {
+              require("utils.lualine.components").tuna_submission(),
+              color = require("utils.lualine.components").tuna_submission_color(),
+
+              padding = {
+                right = 2,
+              },
             },
 
             {
