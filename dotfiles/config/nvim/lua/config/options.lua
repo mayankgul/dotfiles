@@ -24,3 +24,5 @@ vim.opt.sessionoptions = {
 
 vim.opt.statuscolumn = ""
 vim.opt.foldcolumn = "0"
+
+vim.opt.fillchars:append({ eob = "~" })

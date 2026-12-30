@@ -21,7 +21,7 @@ return {
 
       vim.g.gruvbox_material_ui_contrast = "low"
 
-      vim.g.gruvbox_material_show_eob = 0
+      vim.g.gruvbox_material_show_eob = 1
     end,
 
     config = function()
