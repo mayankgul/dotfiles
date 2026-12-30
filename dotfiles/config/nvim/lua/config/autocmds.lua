@@ -39,3 +39,12 @@ vim.api.nvim_create_autocmd({ "BufWinEnter", "OptionSet" }, {
     end
   end,
 })
+
+vim.api.nvim_create_autocmd("BufWritePre", {
+  group = vim.api.nvim_create_augroup("RelativeSavePath", {
+    clear = true,
+  }),
+  callback = function()
+    vim.cmd("cd .")
+  end,
+})
