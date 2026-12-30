@@ -16,7 +16,7 @@ return {
     local output = vim.fn.expand("%:p:r")
 
     return {
-      cmd = { "g++-16" },
+      cmd = { "clang++" },
 
       args = {
         "-std=c++20",
