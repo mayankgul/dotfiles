@@ -261,11 +261,12 @@ return {
 
             -- Tuna submission verdict
             {
-              require("utils.lualine.components").tuna_submission(),
-              color = require("utils.lualine.components").tuna_submission_color(),
+              require("utils.lualine.components").tuna_submission,
+              cond = require("utils.lualine.components").tuna_submission_cond,
+              color = require("utils.lualine.components").tuna_submission_color,
 
               padding = {
-                right = 2,
+                right = 1,
               },
             },
 

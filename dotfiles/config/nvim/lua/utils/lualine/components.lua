@@ -10,13 +10,14 @@ local tuna_verdicts = {
 
 local function tuna_submission_state()
   local submit = require("tuna.problem.submit")
-  local status = submit.status()
+  local status = (submit.status() or ""):gsub("^🐟%s*", "")
 
   if not status or status == "" then
-    return nil
+    return "", "", "yellow"
   end
 
   local normalized = status:lower()
+  status = status:gsub("^%l", string.upper)
 
   for _, verdict in ipairs(tuna_verdicts) do
     if normalized:find(verdict.pattern, 1, true) then
@@ -152,5 +153,9 @@ return {
       fg = colors[color or "yellow"],
       gui = "bold",
     }
+  end,
+
+  tuna_submission_cond = function()
+    return require("tuna.problem.submit").is_submitting()
   end,
 }
