@@ -20,7 +20,7 @@ return {
       },
 
       submit = {
-        command = 'submitter "$(URL)" "$(LANG)" "$(FABSPATH)"',
+        command = 'cd && submitter "$(URL)" "$(LANG)" "$(FABSPATH)"',
         languages = {
           cpp = "C++",
         },
